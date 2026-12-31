@@ -1,0 +1,12 @@
+{
+  "name": "mardo.music-harmony-theory",
+  "version": "0.9.0",
+  "private": true,
+  "license": "MIT",
+  "type": "module",
+  "main": "main.js",
+  "scripts": {
+    "test": "node test/run.mjs && node test/property.test.mjs && node test/edge-cases.test.mjs",
+    "verify": "bash test/verify.sh"
+  }
+}

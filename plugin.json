@@ -1,0 +1,13 @@
+{
+  "api": 1,
+  "id": "mardo.music-harmony-theory",
+  "name": "Harmony & Theory",
+  "description": "Spell scales and chords, analyze progressions, audit four voices and compare tunings with an inline circle of fifths and piano keyboard.",
+  "version": "0.9.0",
+  "minMardo": "1.2.8",
+  "main": "main.js",
+  "scope": "editor",
+  "documents": ["*.md", "*.markdown", "*.mdown"],
+  "permissions": [],
+  "commands": [{"id": "toggleHarmony", "title": "Harmony & Theory — Toggle inline reports"}]
+}
